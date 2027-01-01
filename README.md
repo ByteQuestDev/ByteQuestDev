@@ -14,7 +14,7 @@ Welcome to ByteQuest! This is where technology, programming, and creativity come
 To make learning technology easier, more accessible, and enjoyable for everyone.
 
 ### Connect with ByteQuest
-- **YouTube:** [Visit our channel](YOUR_YOUTUBE_CHANNEL_LINK)
+- **YouTube:** [Visit our channel](https://youtube.com/@ByteQuestDev)
 
 ---
 
